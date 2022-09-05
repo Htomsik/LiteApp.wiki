@@ -1,7 +1,21 @@
 _**Stores is keep information and notify when it changes.**_
 
 ### Diagram
+
 ![](https://raw.githubusercontent.com/Htomsik/LiteApp/master/Structures/Store/Store.png)
+
+
+In yours realizations Store can have some different notifiers.
+
+Example:
+- Notify when value is null or default.
+- Notify when value is same as custom parameters.
+
+It depends on your imagination and needs.
+
+> I think, later i will add Stores with notifiers that were you seen in example.
+
+
 
 ### Simple store realization example
 
