@@ -1,1 +1,1 @@
-### Welcome to the LiteApp wiki!
+## Welcome to the LiteApp wiki!
