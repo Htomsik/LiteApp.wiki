@@ -1,12 +1,9 @@
-# Main Idea: 
 _**Stores is keep information and notify when it changes.**_
 
-# Realization
-
-## Diagram
+### Diagram
 ![](https://raw.githubusercontent.com/Htomsik/LiteApp/master/Structures/Store/Store.png)
 
-## Simple store realization example
+### Simple store realization example
 
 <details>
   <summary>Store example</summary>
