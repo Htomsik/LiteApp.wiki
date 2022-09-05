@@ -5,4 +5,4 @@
 
 You can install it via NuGet:
 
-[LiteApp](https://www.nuget.org/packages/LiteApp/)
+- [LiteApp](https://www.nuget.org/packages/LiteApp/)
