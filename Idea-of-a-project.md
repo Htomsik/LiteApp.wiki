@@ -1,10 +1,10 @@
 ## **Main idea is separation MVVM projects on re-used units:**
 
-## [Stores]()
+### [Stores]()
 
   _**Stores is keep information and notify when it changes.**_
 
-## [Services]()
+### [Services]()
 
 _**Services is processing information or manage it in stores.**_
 
@@ -12,7 +12,7 @@ They are usually do 1-2 operations and user* doesn't know how service work. He o
 
 > user - is a abstraction of something that use service
 
-## [Repositories]()
+### [Repositories]()
 
 _**Repositories is a advanced stores that have more processing methods than in services**_
 
