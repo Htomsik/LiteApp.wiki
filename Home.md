@@ -1,6 +1,3 @@
-## Welcome to the LiteApp wiki!
-
-
 ## Download
 
 You can install it via NuGet:
