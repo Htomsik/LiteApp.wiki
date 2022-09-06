@@ -35,7 +35,7 @@ In yours realizations Services can be re-used with switchable store.
 
 </details>
 
-### Current services in package:
+### Current services in package
 
 > Data is actual on v0.0.7 
 
