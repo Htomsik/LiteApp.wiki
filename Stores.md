@@ -5,7 +5,7 @@ _**Stores is keep information and notify when it changes.**_
 ![](https://raw.githubusercontent.com/Htomsik/LiteApp/master/Structures/Store/Store.png)
 
 
-In yours realizations Store can have some different notifiers.
+In yours realizations Store can have more than one some different notifiers.
 
 Example:
 - Notify when value is null or default.
